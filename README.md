@@ -1,3 +1,4 @@
+
 # 🕸️ Simple Web Scraper Project with Python
 
 This is a simple web scraping project built to demonstrate how to work with the requests and BeautifulSoup libraries in Python.
@@ -15,3 +16,4 @@ This is a simple web scraping project built to demonstrate how to work with the 
 ```bash
 git clone <your repository URL>
 cd python-web-scraper
+# python-web-scraper
